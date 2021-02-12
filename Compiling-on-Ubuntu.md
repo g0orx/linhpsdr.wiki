@@ -8,18 +8,26 @@ The following packages are required if SOAPYSDR is enabled in the Makefile:
 
   <pre>sudo apt install libsoapysdr-dev</pre>
 
+# Create a directory to clone wdsp and linhpsdr into.
+
+<pre>cd
+mkdir github</pre>
+
 # WDSP
 
 linHPSDR uses the WDSP dsp library which needs to be downloaded and compiled.
 
-<pre>git clone https://github.com/g0orx/wdsp.git
+<pre>cd ~/github
+git clone https://github.com/g0orx/wdsp.git
 cd wdsp
 make
 sudo make install</pre>
 
-# Compile linhpsdr
+# Download and Compile linhpsdr
 
-<pre>cd ~/github/linhpsdr
+<pre>cd ~/github
+git clone https://github.com/g0orx/linhpsdr.git
+cd linhpsdr
 make clean
 make -j4
 sudo make install</pre>
