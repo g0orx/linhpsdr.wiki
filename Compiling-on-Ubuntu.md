@@ -17,4 +17,10 @@ linHPSDR uses the WDSP dsp library which needs to be downloaded and compiled.
 `make`<br/>
 `sudo make install`
 
+# Compile pihpsdr
+
+<pre>cd ~/github/linhpsdr
+make clean
+make -j4
+sudo make install</pre>
 
