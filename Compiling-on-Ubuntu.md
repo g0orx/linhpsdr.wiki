@@ -19,7 +19,7 @@ linHPSDR uses the WDSP dsp library which needs to be downloaded and compiled.
 <pre>cd ~/github
 git clone https://github.com/g0orx/wdsp.git
 cd wdsp
-make
+make -j4
 sudo make install</pre>
 
 # Download and Compile linhpsdr
