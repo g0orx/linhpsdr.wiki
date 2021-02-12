@@ -10,8 +10,7 @@ The following packages are required if SOAPYSDR is enabled in the Makefile:
 
 # Create a directory to clone wdsp and linhpsdr into.
 
-<pre>cd
-mkdir github</pre>
+<pre>mkdir ~/github</pre>
 
 # WDSP
 
