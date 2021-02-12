@@ -1,5 +1,5 @@
 
-[Compiling on Ubuntu 20.10](https://github.com/g0orx/linhpsdr/wiki/Compiling-on-Ubuntu)
+[Compiling on Ubuntu 20.10](https://github.com/g0orx/linhpsdr/wiki/Compiling-on-Ubuntu-20.10)
 
 ### linHPSDR receiving FT8 on 20 Mtrs using a Hermes Lite
 
