@@ -17,7 +17,7 @@ cd wdsp
 make
 sudo make install</pre>
 
-# Compile pihpsdr
+# Compile linhpsdr
 
 <pre>cd ~/github/linhpsdr
 make clean
