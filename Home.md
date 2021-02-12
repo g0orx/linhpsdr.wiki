@@ -1,4 +1,3 @@
-Welcome to the linhpsdr wiki!
 
 Compile on ![Ubuntu](https://github.com/g0orx/linhpsdr/wiki/Compiling-on-Ubuntu)
 
