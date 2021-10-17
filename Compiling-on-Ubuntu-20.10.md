@@ -38,5 +38,5 @@ git pull
 cd ~/github/linhpsdr
 git pull</pre>
 
-If there are no source changes then you should see 'Already up-to-date.' displayed.  If there are any changes then it will download them and you should then run 'make clean;make -j4;sudo make install' in each directory one that has changes.
+If there are no source changes then you should see 'Already up-to-date.' displayed.  If there are any changes then it will download them and you should then run 'make clean;make -j4;sudo make install' in each one that has changes.
 
