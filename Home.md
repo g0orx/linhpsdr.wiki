@@ -8,3 +8,7 @@
 ### linHPSDR receiving QO-100 using a Pluto SDR
 
 ![QO-100](https://github.com/g0orx/linhpsdr/blob/master/images/linhpsdr-qo100.png)
+
+### linHPSDR running on a risc-v quad core processor
+
+![risc-v](https://github.com/g0orx/linhpsdr/blob/master/images/Risc5-Debian.png)
