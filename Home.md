@@ -11,4 +11,4 @@
 
 ### linHPSDR running on a risc-v quad core processor
 
-![risc-v](https://github.com/g0orx/linhpsdr/blob/master/images/Risc5-Debian.png)
+![risc-v](https://github.com/g0orx/linhpsdr/blob/master/images/RiscV-Debian.png)
